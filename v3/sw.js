@@ -1,5 +1,5 @@
 /* v3 のアプリと鑑賞ページを保存。ほかの版のキャッシュには触れない。 */
-const CACHE = 'mini-suisou3-v3.0.0-beta2';
+const CACHE = 'mini-suisou3-v3.0.0-beta3';
 const FILES = ['./', './index.html', './clione-lab.html', './manifest.webmanifest', './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png'];
 const scope = self.registration.scope;
 const page = path => new URL(path, scope).href;
