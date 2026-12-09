@@ -1,6 +1,6 @@
 /* v3 のアプリと鑑賞ページを保存。ほかの版のキャッシュには触れない。 */
-const CACHE = 'mini-suisou3-v3.0.0-beta3';
-const FILES = ['./', './index.html', './clione-lab.html', './manifest.webmanifest', './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png'];
+const CACHE = 'mini-suisou3-v3.0.0-beta4';
+const FILES = ['./', './index.html', './clione-lab.html', './clione-lab-original-volume.html', './reef/tatsu-angles.webp', './reef/kuma-angles.webp', './reef/mendako-angles.webp', './manifest.webmanifest', './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png'];
 const scope = self.registration.scope;
 const page = path => new URL(path, scope).href;
 self.addEventListener('install', e => {

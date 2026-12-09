@@ -1282,7 +1282,7 @@ SCREENS.reef=(el)=>{
  f.setAttribute('title','クリオネと、ひかりの合図');
  f.setAttribute('sandbox','allow-scripts');
  f.style.cssText='position:absolute;inset:0;width:100%;height:100%;border:0;display:block;background:#09182f';
- f.src=new URL('./clione-lab.html',location.href).href;el.append(f);
+ f.src=new URL('./clione-lab-original-volume.html',location.href).href;el.append(f);
  const b=mkBtn(el,'hb','<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M25 11 L16 20 L25 29" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>',LAB_EDGE+'left:calc(var(--u)*3);z-index:3',()=>go('clione'));
  b.setAttribute('aria-label','クリオネの画面に戻る');
 };
